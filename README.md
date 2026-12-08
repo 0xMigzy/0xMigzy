@@ -4,13 +4,35 @@ Web3 front end engineer in London. I build trading and DeFi products with **Reac
 
 ## Work
 
-### Pudgy Terminal: Pudgy Penguins *(Front End Engineer, contract · private repo)*
-A crypto trading platform. The code is private, so here's what I work on:
-- Own 50+ tickets across trading pages, the homepage, social features and a UI redesign
-- Built token and perps order forms with live risk, open positions and PnL
-- Test-first with Vitest; every change goes through peer code review
+### Pudgy Terminal · Pudgy Penguins
+*Front End Engineer (contract) · Oct 2026 – present · React, TypeScript, Vitest · private repo*
 
-**Stack:** React, TypeScript, Vitest
+Pudgy Terminal is Pudgy Penguins' crypto trading platform: spot tokens, perpetual futures and a social layer for following traders. I've been assigned **74 tickets** and in two months shipped **60** of them to staging or production.
+
+**Trading**
+- Rebuilt the token and perps order tickets: risk updates live as you choose size and leverage, followed by a clear order review and result
+- Built open perps position management and a per-token trade history with entry, PnL and exits
+- Added risk-based position sizing, Pro trading screens for tokens and perps, and EVM token pages to the same standard
+- One-tap price alerts from any asset page; signed-out visitors can browse token and perp pages
+
+**Discover homepage (15-part rebuild)**
+- Put a moving-price ticker, morning brief, scouted tokens, new listings, crowd data, alerts, watchlist and the AI agent dock into one layout
+- Finished it for phones, keyboard users and live data states
+
+**Social**
+- Universal feed, follow controls and counts, leaderboard rank cards and profile editing
+- Jump from a followed trader's trade straight into the same trade, attach chart snapshots, and report, block or mute users
+
+**App-wide UI overhaul**
+- Redesigned Live Markets, the Alerts tab, global search, the account and wallet menu, and token pages
+- Built a shared financial glossary and notification preferences, and removed technical copy across the app
+
+**Back end**
+- Assigned back-end work on the trading engine and API: extending the automated Exit Manager to EVM trades, fixing perps protection alerts that stored the position sequence in too small a data type, aligning the AI agent's daily guardrail counts with the user's local day, and removing old API reads
+
+**How I work**
+- Every ticket: investigate → write down decisions → get the plan approved → write tests first in Vitest → screenshot proof of the UI → peer review on GitHub
+- I fix what I find along the way, like flickering rows, font fallbacks, raw addresses shown instead of token symbols, and an AI chat check that only read the first 100 positions
 
 ## Projects
 
