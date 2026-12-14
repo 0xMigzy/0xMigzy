@@ -39,7 +39,7 @@ Pudgy Terminal is Pudgy Penguins' crypto trading platform: spot tokens, perpetua
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
 | [**PerpGuard**](https://github.com/0xMigzy/PerpGuard) | Liquidation analytics and prevention bot on Monad. 66% of liquidations were preventable | Next.js, viem, Envio, PostgreSQL | [Live](https://perpguard.app) |
-| [**Off-Chain Price Oracle**](https://github.com/0xMigzy/offchain-price-oracle) | Go job queue that writes prices to a Solidity contract on Sepolia | Go, Solidity, Foundry, Redis, Next.js | [Contract](https://sepolia.etherscan.io/address/0x5178A4Ed5A008feE6153c85815445C1d7d76c4d7) |
+| [**Oracle Lab**](https://github.com/0xMigzy/oracle-lab) | Go job queue that writes prices to a Solidity contract on Sepolia | Go, Solidity, Foundry, Redis, Next.js | [Live](https://oracle-lab-demo.vercel.app) · [Contract](https://sepolia.etherscan.io/address/0x5178A4Ed5A008feE6153c85815445C1d7d76c4d7) |
 | [**AutoStack**](https://github.com/0xMigzy/autostackbot) | Recurring crypto buys from a Tangem wallet, approved with a card tap | Node.js, Tangem MCP, React | [Demo](https://youtube.com/shorts/AcDrbXn_oiw) |
 | [**Aave V3 flash loan**](https://github.com/0xMigzy/aave-flash-loan) · [**Uniswap V3 fork test**](https://github.com/0xMigzy/v3-fork-test) | Mainnet fork tests of DeFi protocols | Solidity, Foundry | |
 
