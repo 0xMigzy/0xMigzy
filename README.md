@@ -39,7 +39,7 @@ TypeScript · Envio HyperIndex · PostgreSQL · viem · Next.js<br>
 A Go worker takes price requests from a Redis Streams queue and writes them to a Solidity contract on Sepolia. A dashboard traces each request to its on-chain receipt. Prices are simulated.
 
 Go · Redis Streams · Solidity · Foundry · Next.js<br>
-[Sepolia contract](https://sepolia.etherscan.io/address/0x5178A4Ed5A008feE6153c85815445C1d7d76c4d7) · [Case study](https://maxwell-igbokwe.vercel.app/projects/oracle-lab)
+[Live (read-only)](https://oracle-lab-demo.vercel.app) · [Sepolia contract](https://sepolia.etherscan.io/address/0x5178A4Ed5A008feE6153c85815445C1d7d76c4d7) · [Case study](https://maxwell-igbokwe.vercel.app/projects/oracle-lab)
 
 ### [AutoStack](https://github.com/0xMigzy/autostackbot)
 
