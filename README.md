@@ -1,47 +1,65 @@
-# Hi, I'm Maxwell 👋
+# Maxwell Igbokwe
 
-Web3 front end engineer in London. I build trading and DeFi products with **React, TypeScript, viem and Next.js**, and I also work in **Solidity and Go**.
+Blockchain Engineer in London, UK, working on trading and DeFi products. I build the screen, the transaction and the data behind it.
 
-## Work
+<picture><img src="icons/globe.svg" width="16" height="16" alt=""></picture>&nbsp;[Portfolio](https://maxwell-igbokwe.vercel.app/) &nbsp;&nbsp; <picture><img src="icons/linkedin.svg" width="16" height="16" alt=""></picture>&nbsp;[LinkedIn](https://www.linkedin.com/in/maxwell-igbokwe/) &nbsp;&nbsp; <picture><img src="icons/mail.svg" width="16" height="16" alt=""></picture>&nbsp;[Email](mailto:maxwell.igbokwe@live.com)
 
-### Pudgy Terminal · Pudgy Penguins
-*Front End Engineer (contract) · Oct 2026 – present · React, TypeScript, Vitest · private repo*
+## Experience
 
-Pudgy Terminal is Pudgy Penguins' crypto trading platform: spot tokens, perpetual futures and a social layer for following traders. I've been assigned **74 tickets** and in two months shipped **60** of them to staging or production.
+**Blockchain Engineer (Contract), Pudgy Penguins** · October 2026 – present
 
-**Trading**
-- Rebuilt the token and perps order tickets: risk updates live as you choose size and leverage, followed by a clear order review and result
-- Built open perps position management and a per-token trade history with entry, PnL and exits
-- Added risk-based position sizing, Pro trading screens for tokens and perps, and EVM token pages to the same standard
-- One-tap price alerts from any asset page; signed-out visitors can browse token and perp pages
+I work on Pudgy Terminal, a trading platform for spot tokens and perpetual futures. I've built order tickets that update risk as size and leverage change, position management, and per-token trade history with PnL. The code is private.
 
-**Discover homepage (15-part rebuild)**
-- Put a moving-price ticker, morning brief, scouted tokens, new listings, crowd data, alerts, watchlist and the AI agent dock into one layout
-- Finished it for phones, keyboard users and live data states
+React · TypeScript · Vitest
 
-**Social**
-- Universal feed, follow controls and counts, leaderboard rank cards and profile editing
-- Jump from a followed trader's trade straight into the same trade, attach chart snapshots, and report, block or mute users
+## What I build
 
-**App-wide UI overhaul**
-- Redesigned Live Markets, the Alerts tab, global search, the account and wallet menu, and token pages
-- Built a shared financial glossary and notification preferences, and removed technical copy across the app
+- **Trading infrastructure:** order tickets, risk previews, position management and liquidation analytics
+- **DeFi applications:** transaction building, simulation and signing on Solana and EVM chains
+- **Full-stack products:** React front ends, Node.js and Go services, indexers and databases
 
-**Back end**
-- Assigned back-end work on the trading engine and API: extending the automated Exit Manager to EVM trades, fixing perps protection alerts that stored the position sequence in too small a data type, aligning the AI agent's daily guardrail counts with the user's local day, and removing old API reads
+## Featured projects
 
-**How I work**
-- Every ticket: investigate → write down decisions → get the plan approved → write tests first in Vitest → screenshot proof of the UI → peer review on GitHub
-- I fix what I find along the way, like flickering rows, font fallbacks, raw addresses shown instead of token symbols, and an AI chat check that only read the first 100 positions
+### [FundFlow](https://github.com/0xMigzy/FundFlow)
 
-## Projects
+Buys a token on Jupiter and shorts it on Phoenix in one Solana transaction, so both sides of the hedge execute or neither does. Used on mainnet with one signature to open and one to close.
 
-| Project | What it does | Stack | Links |
-| --- | --- | --- | --- |
-| [**PerpGuard**](https://github.com/0xMigzy/PerpGuard) | Liquidation analytics and prevention bot on Monad. 66% of liquidations were preventable | Next.js, viem, Envio, PostgreSQL | [Live](https://perpguard.app) |
-| [**Oracle Lab**](https://github.com/0xMigzy/oracle-lab) | Go job queue that writes prices to a Solidity contract on Sepolia | Go, Solidity, Foundry, Redis, Next.js | [Live](https://oracle-lab-demo.vercel.app) · [Contract](https://sepolia.etherscan.io/address/0x5178A4Ed5A008feE6153c85815445C1d7d76c4d7) |
-| [**AutoStack**](https://github.com/0xMigzy/autostackbot) | Recurring crypto buys from a Tangem wallet, approved with a card tap | Node.js, Tangem MCP, React | [Demo](https://youtube.com/shorts/AcDrbXn_oiw) |
-| [**Aave V3 flash loan**](https://github.com/0xMigzy/aave-flash-loan) · [**Uniswap V3 fork test**](https://github.com/0xMigzy/v3-fork-test) | Mainnet fork tests of DeFi protocols | Solidity, Foundry | |
+TypeScript · Next.js · @solana/kit · Jupiter · Phoenix<br>
+[Live](https://fundflow-sol.vercel.app) · [Case study](https://maxwell-igbokwe.vercel.app/projects/fundflow)
+
+### [PerpGuard](https://github.com/0xMigzy/PerpGuard)
+
+Liquidation analytics for Perpl, a perpetuals exchange on Monad, built from 113M+ indexed on-chain events. In 62.3% of liquidations, the trader had enough spare balance to keep the position open. Now a read-only archive, as Perpl ended trading in December 2026.
+
+TypeScript · Envio HyperIndex · PostgreSQL · viem · Next.js<br>
+[Live](https://perpguard.app) · [Case study](https://maxwell-igbokwe.vercel.app/projects/perpguard)
+
+### [Oracle Lab](https://github.com/0xMigzy/oracle-lab)
+
+A Go worker takes price requests from a Redis Streams queue and writes them to a Solidity contract on Sepolia. A dashboard traces each request to its on-chain receipt. Prices are simulated.
+
+Go · Redis Streams · Solidity · Foundry · Next.js<br>
+[Sepolia contract](https://sepolia.etherscan.io/address/0x5178A4Ed5A008feE6153c85815445C1d7d76c4d7) · [Case study](https://maxwell-igbokwe.vercel.app/projects/oracle-lab)
+
+### [AutoStack](https://github.com/0xMigzy/autostackbot)
+
+A Telegram bot that prepares recurring crypto buys. The user approves each one by tapping a Tangem card, so the bot never holds signing keys.
+
+Node.js · Tangem MCP · Telegram Bot API · React<br>
+[Demo](https://0xmigzy.github.io/autostackbot/) · [Case study](https://maxwell-igbokwe.vercel.app/projects/autostack)
+
+**Protocol studies:** [Aave V3 flash loan](https://github.com/0xMigzy/aave-flash-loan) and [Uniswap V3 liquidity position](https://github.com/0xMigzy/v3-fork-test), both tested on an Ethereum mainnet fork with Foundry.
+
+## Technical stack
+
+- **Languages:** <picture><img src="icons/typescript.svg" width="16" height="16" alt=""></picture>&nbsp;TypeScript &nbsp;&nbsp; <picture><img src="icons/javascript.svg" width="16" height="16" alt=""></picture>&nbsp;JavaScript &nbsp;&nbsp; <picture><img src="icons/solidity.svg" width="16" height="16" alt=""></picture>&nbsp;Solidity &nbsp;&nbsp; <picture><img src="icons/go.svg" width="16" height="16" alt=""></picture>&nbsp;Go
+- **Frontend:** <picture><img src="icons/react.svg" width="16" height="16" alt=""></picture>&nbsp;React &nbsp;&nbsp; <picture><img src="icons/nextdotjs.svg" width="16" height="16" alt=""></picture>&nbsp;Next.js &nbsp;&nbsp; <picture><img src="icons/tailwindcss.svg" width="16" height="16" alt=""></picture>&nbsp;Tailwind&nbsp;CSS
+- **Blockchain:** <picture><img src="icons/ethereum.svg" width="16" height="16" alt=""></picture>&nbsp;EVM &nbsp;&nbsp; <picture><img src="icons/solana.svg" width="16" height="16" alt=""></picture>&nbsp;Solana &nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="icons/viem-dark.png"><img src="icons/viem-light.png" width="16" height="16" alt=""></picture>&nbsp;viem &nbsp;&nbsp; <picture><img src="icons/foundry.png" width="16" height="16" alt=""></picture>&nbsp;Foundry &nbsp;&nbsp; Envio&nbsp;HyperIndex
+- **Backend and data:** <picture><img src="icons/nodedotjs.svg" width="16" height="16" alt=""></picture>&nbsp;Node.js &nbsp;&nbsp; <picture><img src="icons/postgresql.svg" width="16" height="16" alt=""></picture>&nbsp;PostgreSQL &nbsp;&nbsp; <picture><img src="icons/redis.svg" width="16" height="16" alt=""></picture>&nbsp;Redis
+- **Testing and tooling:** <picture><img src="icons/vitest.svg" width="16" height="16" alt=""></picture>&nbsp;Vitest &nbsp;&nbsp; <picture><img src="icons/docker.svg" width="16" height="16" alt=""></picture>&nbsp;Docker &nbsp;&nbsp; <picture><img src="icons/githubactions.svg" width="16" height="16" alt=""></picture>&nbsp;GitHub&nbsp;Actions
 
 ## Contact
-[LinkedIn](https://linkedin.com/in/maxwell-igbokwe) · Maxwell.igbokwe@live.com
+
+I'm interested in frontend and full-stack roles across trading, DeFi, exchanges and fintech.
+
+<picture><img src="icons/mail.svg" width="16" height="16" alt=""></picture>&nbsp;[maxwell.igbokwe@live.com](mailto:maxwell.igbokwe@live.com) &nbsp;&nbsp; <picture><img src="icons/linkedin.svg" width="16" height="16" alt=""></picture>&nbsp;[LinkedIn](https://www.linkedin.com/in/maxwell-igbokwe/) &nbsp;&nbsp; <picture><img src="icons/globe.svg" width="16" height="16" alt=""></picture>&nbsp;[Portfolio](https://maxwell-igbokwe.vercel.app/)
