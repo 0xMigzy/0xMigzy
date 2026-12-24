@@ -6,9 +6,9 @@ Blockchain Engineer in London, UK, working on trading and DeFi products. I build
 
 ## Experience
 
-**Blockchain Engineer (Contract), Pudgy Penguins** · October 2026 – present
+**Blockchain Engineer (Contract), Decentral Hub** · October 2026 – present
 
-I work on Pudgy Terminal, a trading platform for spot tokens and perpetual futures. I've built order tickets that update risk as size and leverage change, position management, and per-token trade history with PnL. The code is private.
+I work on a trading platform for spot tokens and perpetual futures. I've built order tickets that update risk as size and leverage change, position management, and per-token trade history with PnL. The code is private.
 
 React · TypeScript · Vitest
 
