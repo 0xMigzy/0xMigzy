@@ -8,7 +8,7 @@ Blockchain Engineer in London, UK, working on trading and DeFi products. I build
 
 **Blockchain Engineer (Contract), Decentral Hub** · October 2026 – present
 
-I build the front end of a crypto trading terminal for spot and perpetual futures: order tickets with live risk, positions, PnL and trade history. I connect each screen to the backend team's trading APIs. When data is missing or out of date, the screen says so and never shows a made-up number. I make my own technical decisions on each ticket and record them in the pull request, with what I checked and what I could not verify. I test my work before review: tests first in Vitest, then every screen on desktop, tablet and phone. I also set up calls with the team to plan and review work on the terminal. The code is private.
+I build the front end of a crypto trading terminal for spot and perpetual futures: order tickets, positions, PnL and trade history. I make my own technical decisions, test every screen before review and set up calls with the team to plan the work. The code is private.
 
 React · TypeScript · Vitest
 
